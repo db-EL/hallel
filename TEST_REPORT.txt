@@ -1,0 +1,93 @@
+Hall-EL Omotayo — Functional and Non-Functional Test Report
+
+TEST SCOPE
+This report covers the latest upgrade that added Instagram-style engagement on both Works and Services, button animation effects, and packaging into the final ZIP.
+
+FUNCTIONAL TESTS COMPLETED
+1. PHP syntax validation
+- Ran php -l on every PHP file in the project.
+- Result: PASS.
+
+2. Works engagement flow
+- Verified work detail page contains:
+  - functional like button endpoint hook
+  - visible like count
+  - visible view count
+  - visible comments count
+  - anchored comments section
+- Result: PASS.
+
+3. Services engagement flow
+- Verified services page contains:
+  - functional like button endpoint hook for each service
+  - visible like count
+  - visible view count
+  - visible comments count
+  - public comment form and visible comment list for each service
+- Result: PASS.
+
+4. API route integrity
+- Verified these new/updated endpoints exist and are wired into the UI:
+  - api/toggle-like.php
+  - api/toggle-service-like.php
+  - api/post-comment.php
+  - api/post-service-comment.php
+- Result: PASS.
+
+5. Frontend interaction wiring
+- Verified main.js handles:
+  - work likes
+  - service likes
+  - pressed button states
+  - scroll progress bar
+  - reveal-on-scroll
+  - autoplay/pause on video visibility
+- Result: PASS.
+
+6. Styling integration
+- Verified style.css contains the required classes for:
+  - Instagram-style comments
+  - engagement pills
+  - animated buttons
+  - hover/pressed effects
+- Result: PASS.
+
+NON-FUNCTIONAL TESTS COMPLETED
+1. Maintainability
+- Shared helpers are centralized in includes/functions.php.
+- New service engagement logic follows the same pattern as works engagement.
+- Result: PASS.
+
+2. UI consistency
+- Works and Services now use a matching engagement layout and matching comment style.
+- Result: PASS.
+
+3. Responsiveness review
+- Mobile styles exist for stacked engagement pills and single-column comment posting.
+- Result: PASS by code review.
+
+4. Performance-minded behavior
+- Video playback uses IntersectionObserver so media only plays when visible.
+- Like buttons update asynchronously without full page reload.
+- Result: PASS by code review.
+
+5. Security checks reviewed
+- Like/comment POST actions use CSRF tokens.
+- User-generated text is escaped before output.
+- Result: PASS by code review.
+
+LIMITATIONS OF THIS TEST PASS
+- No live MySQL server was available in this container, so database-backed browser testing could not be completed end-to-end here.
+- No live Paystack webhook/callback test could be completed here because that requires valid keys and a reachable public URL.
+- The completed checks are syntax validation, route integrity review, frontend wiring verification, and code-path review.
+
+LIVE VERIFICATION TO RUN IN XAMPP
+After importing the database and starting Apache/MySQL, test these in order:
+1. Open Home, Works, and Services.
+2. Like a work and confirm the count changes.
+3. Like a service and confirm the count changes.
+4. Post a work comment and confirm it appears publicly.
+5. Post a service comment and confirm it appears publicly.
+6. Scroll to video sections and confirm autoplay starts when visible.
+7. Log in as Designer and confirm dashboard still loads correctly.
+8. Test Paystack only after adding real/test keys.

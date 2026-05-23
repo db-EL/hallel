@@ -1,0 +1,31 @@
+Latest corrections applied:
+- includes/auth.php
+  - styled access denied page
+  - graceful oversized POST/CSRF handling with flash redirect
+- .user.ini and .htaccess
+  - increased upload and post limits
+- api/save-contact.php
+  - success message changed to "Successfully sent"
+- index.php
+  - separate hero cover image and about/profile image
+  - uses saved position and zoom values
+- designer/profile.php
+  - fixed X/Y sliders
+  - added zoom sliders for avatar and cover
+- api/update-profile.php
+  - saves avatar_zoom and cover_zoom
+- includes/footer.php
+  - footer connect links now show icon + name permanently with neon border
+- assets/css/style.css
+  - mobile engagement row side-by-side and smaller
+  - footer socials static hover-safe layout
+  - service/work engagement row no longer scrolls inside media frame
+  - preview zoom styling
+- assets/js/main.js
+  - fixed preview x/y sync and zoom sync
+- database/schema.sql
+  - added avatar_zoom and cover_zoom fields
+- refined mobile engagement row for very small devices so like/comment/view stay side by side
+- changed dashboard cover preview to circular and kept homepage rendering tied to saved cover/profile positions + zoom
+- increased upload/post limits and improved upload-limit warnings
+- made Book the Designer button more interactive

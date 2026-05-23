@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="860" viewBox="0 0 800 860" fill="none">
+<rect width="800" height="860" rx="40" fill="#171720"/>
+<circle cx="400" cy="295" r="125" fill="#2A2A36"/>
+<rect x="210" y="450" width="380" height="220" rx="110" fill="#2A2A36"/>
+<circle cx="402" cy="420" r="190" stroke="#FF5A1F" stroke-opacity="0.4" stroke-width="10"/>
+<text x="400" y="760" text-anchor="middle" fill="#FF8A57" font-size="34" font-family="Arial">Responsive Picture Space</text>
+</svg>
